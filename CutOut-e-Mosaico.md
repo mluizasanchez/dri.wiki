@@ -5,8 +5,11 @@
 ### CutOut
 A geração de um arquivo de _**CutOut**_  permite que o usuário realize sua pesquisa em uma imagem mais reduzida. 
 
-O usuário deve selecionar parâmetros para a geração deste arquivo, que são:
+== Não sei se entendi certo mas achei que isso materializa o que é o CutOut
 
+
+O usuário deve selecionar parâmetros para a geração deste arquivo, que são:
+-
 
 Observações:
 * A geração do arquivo de CutOut se dará com execução em background.
