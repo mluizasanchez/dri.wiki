@@ -10,8 +10,7 @@ Os links abaixo direcional para os arquivos de especificação de cada Sprint.
 
 [Tarefas Sprint6](https://github.com/mluizasanchez/dri/wiki/Sprint-6)
 
-[Tarefas Sprint7](https://github.com/mluizasanchez/dri/wiki/Sprint-7)
+[Tarefas Sprint7](https://drive.google.com/drive/folders/0B5jYNK0alOSKQWZRN0NrSXppaWM)
 
-[Tarefas Sprint8](https://github.com/mluizasanchez/dri/wiki/Sprint-8)
-
+[Tarefas Sprint8](https://drive.google.com/drive/folders/0B5jYNK0alOSKanJiSlRSdVdzREE)
 
